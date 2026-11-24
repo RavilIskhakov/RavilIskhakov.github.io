@@ -932,7 +932,28 @@ r.style.zoom=z>1?String(z):"";window.ZOOM=z;r.style.setProperty("--vw",(w/z)+"px
       </div>
     </article>
 
-    <article class="case pet" id="ravimo" style="--acc:#7fd4ff;--acc-soft:color-mix(in srgb,var(--acc) 14%,transparent)">
+    <article class="case" id="horseUE" style="--acc:#ffb4a3;--acc-soft:color-mix(in srgb,var(--acc) 14%,transparent)">
+      <div class="case-bar"><span class="kd" aria-hidden="true"></span><span class="node">horse_rider</span><span class="tag"><span data-l="ru">Unreal Engine 5.8 · 2026</span><span data-l="en">Unreal Engine 5.8 · 2026</span></span></div>
+      <div class="case-body">
+        <div class="case-text">
+          <h3><span data-l="ru">Всадник на лошади: процедурная анимация верховой езды</span><span data-l="en">Horse and rider: procedural riding animation</span></h3>
+          <p><span data-l="ru">Система верховой езды: лошадь на Motion Matching и всадник, чья посадка целиком собрана процедурно поверх базовой анимации. Задача была сделать так, чтобы всадник жил вместе с лошадью: реагировал на аллюр, повороты, остановки и рельеф, не дрожал и не проваливался в седло.</span><span data-l="en">A riding system: the horse runs on Motion Matching, and the rider's seat is built entirely procedurally on top of a base animation. The goal was for the rider to live together with the horse: react to the gait, turns, stops and terrain, without jitter and without sinking into the saddle.</span></p>
+          <div class="flow" aria-label="Pipeline"><span><span data-l="ru">Лошадь · Motion Matching</span><span data-l="en">Horse · Motion Matching</span></span><i>→</i><span>IK Retargeter</span><i>→</i><span class="hot"><span data-l="ru">процедурная посадка</span><span data-l="en">procedural seat</span></span><i>→</i><span>Animation Blueprint</span></div>
+          <dl class="meta">
+            <div><dt><span data-l="ru">Стек</span><span data-l="en">Stack</span></dt><dd>Unreal Engine 5.8 · Motion Matching · IK Retargeter · Animation Blueprint</dd></div>
+            <div><dt><span data-l="ru">Запись</span><span data-l="en">Capture</span></dt><dd><span data-l="ru">Геймплей в PIE, геймпад</span><span data-l="en">Gameplay in PIE, gamepad</span></dd></div>
+          </dl>
+        </div>
+        <div class="viewer">
+          <div class="vbar"><span><span data-l="ru">horse_rider · геймплей в UE5</span><span data-l="en">horse_rider · UE5 gameplay</span></span><span class="live"><span class="rec" aria-hidden="true"></span>PIE</span></div>
+          <div class="pet-media" style="aspect-ratio:1600/718"><video class="pet-vid" muted loop playsinline preload="none" poster="horse_unreal_poster.jpg" data-src="horse_unreal.mp4" aria-label="Gameplay in Unreal Engine 5: a rider on a Motion Matching horse driven from a gamepad, turning, running ramps and weaving between pillars"></video>
+            <button type="button" class="pet-play" aria-label="Play / pause"></button></div>
+          <p class="pet-legend"><span data-l="ru">Геймплей из редактора UE5 в режиме PIE, управление с геймпада, 67 с без монтажа: повороты, остановки, рампы, слалом между колоннами.</span><span data-l="en">Gameplay recorded in the UE5 editor in PIE, gamepad control, 67 s with no edits: turns, stops, ramps, a slalom between pillars.</span></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="case pet flip" id="ravimo" style="--acc:#7fd4ff;--acc-soft:color-mix(in srgb,var(--acc) 14%,transparent)">
       <div class="case-bar"><span class="kd" aria-hidden="true"></span><span class="node">ravimo</span><span class="tag"><span data-l="ru">СиДжиФэктори · 2025 · «Рождение империи»</span><span data-l="en">CGF · 2025 · Birth of an Empire</span></span></div>
       <div class="case-body">
         <div class="case-text">
@@ -971,7 +992,7 @@ r.style.zoom=z>1?String(z):"";window.ZOOM=z;r.style.setProperty("--vw",(w/z)+"px
       </div>
     </article>
 
-    <article class="case flip">
+    <article class="case">
       <div class="case-bar"><span class="kd" aria-hidden="true"></span><span class="node">soulslike_aa</span><span class="tag"><span data-l="ru">AA-студия · NDA · 2026</span><span data-l="en">AA studio · NDA · 2026</span></span></div>
       <div class="case-body">
         <div class="case-text">
@@ -1007,7 +1028,7 @@ r.style.zoom=z>1?String(z):"";window.ZOOM=z;r.style.setProperty("--vw",(w/z)+"px
     </article>
 
 
-    <article class="case" id="footContact" style="--acc:#7fd4ff;--acc-soft:color-mix(in srgb,var(--acc) 14%,transparent)">
+    <article class="case flip" id="footContact" style="--acc:#7fd4ff;--acc-soft:color-mix(in srgb,var(--acc) 14%,transparent)">
       <div class="case-bar"><span class="kd" aria-hidden="true"></span><span class="node">foot_contact_cleanup</span><span class="tag"><span data-l="ru">пет-проект · 2026</span><span data-l="en">pet project · 2026</span></span></div>
       <div class="case-body">
         <div class="case-text">
@@ -1044,7 +1065,7 @@ r.style.zoom=z>1?String(z):"";window.ZOOM=z;r.style.setProperty("--vw",(w/z)+"px
     </article>
 
 
-    <article class="case flip">
+    <article class="case">
       <div class="case-bar"><span class="kd" aria-hidden="true"></span><span class="node">facial_mocap_pipeline</span><span class="tag"><span data-l="ru">СиДжиФэктори · 2025–2026</span><span data-l="en">CGF · 2025–2026</span></span></div>
       <div class="case-body">
         <div class="case-text">
